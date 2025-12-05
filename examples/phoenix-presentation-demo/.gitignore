@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Environment variables
+.env
+
+# Generated files
+*.csv
+*.json
+*.parquet
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Phoenix data (optional - uncomment if you don't want to commit datasets)
+# phoenix_qa_dataset.csv
+# phoenix_edge_cases.csv
+# experiment_results.csv
+
+# Logs
+*.log

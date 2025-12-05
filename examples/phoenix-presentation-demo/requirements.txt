@@ -1,0 +1,20 @@
+# Phoenix and core dependencies
+arize-phoenix>=5.0.0
+arize-phoenix-otel
+arize-phoenix-evals
+arize-phoenix-client
+
+# OpenTelemetry instrumentation
+openinference-instrumentation-openai
+
+# LLM providers
+openai>=1.0.0
+
+# Vector store and embeddings
+sentence-transformers
+chromadb
+numpy
+pandas
+
+# Utilities
+python-dotenv
